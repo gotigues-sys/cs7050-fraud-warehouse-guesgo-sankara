@@ -1,0 +1,6 @@
+from_month,to_month,jaccard_top_k,rules_kept,rules_new
+1,2,0.25,8,12
+2,3,0.333,10,10
+3,4,0.29,9,11
+4,5,0.379,11,9
+5,6,0.25,8,12

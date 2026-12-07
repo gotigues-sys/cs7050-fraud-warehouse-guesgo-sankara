@@ -1,0 +1,12 @@
+week_num,split,attribute,psi,week_rows
+18,test,product_code,0.109,2326
+19,test,product_code,0.144,1954
+21,test,product_code,0.208,2093
+22,test,product_code,0.172,2373
+22,test,device_type,0.109,2373
+23,test,product_code,0.191,2287
+24,holdout,product_code,0.175,2141
+24,holdout,device_type,0.115,2141
+25,holdout,product_code,0.261,1870
+26,holdout,product_code,0.179,221
+26,holdout,device_type,0.131,221

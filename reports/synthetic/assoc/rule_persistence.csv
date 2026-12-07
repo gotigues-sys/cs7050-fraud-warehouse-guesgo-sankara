@@ -1,0 +1,49 @@
+antecedent,month_num,lift
+product_code=C & card_type=debit & amount_bucket=q3,1,10.56326530612245
+product_code=C & card_type=debit & amount_bucket=q3,2,5.236622917718324
+product_code=C & card_type=debit & amount_bucket=q3,3,0.30227570161407596
+product_code=C & card_type=debit & amount_bucket=q3,4,0.4496526125440182
+product_code=C & card_type=debit & amount_bucket=q3,5,1.6354691770422107
+product_code=C & card_type=debit & amount_bucket=q3,6,2.4017081059227814
+card_network=visa & amount_bucket=q2 & has_identity=True,1,10.239900041649312
+card_network=visa & amount_bucket=q2 & has_identity=True,2,5.585731112232879
+card_network=visa & amount_bucket=q2 & has_identity=True,3,0.15260520858186358
+card_network=visa & amount_bucket=q2 & has_identity=True,4,0.7722847130699523
+card_network=visa & amount_bucket=q2 & has_identity=True,5,5.216582719876017
+card_network=visa & amount_bucket=q2 & has_identity=True,6,1.4998422049232063
+product_code=C & amount_bucket=q3,1,9.202844774273347
+product_code=C & amount_bucket=q3,2,7.331272084805653
+product_code=C & amount_bucket=q3,3,0.19168703029185305
+product_code=C & amount_bucket=q3,4,0.31937942573219985
+product_code=C & amount_bucket=q3,5,1.3097913322632424
+product_code=C & amount_bucket=q3,6,1.7374058638590335
+amount_bucket=q2 & has_identity=True & address_missing=False,1,9.202844774273347
+amount_bucket=q2 & has_identity=True & address_missing=False,2,5.865017667844523
+amount_bucket=q2 & has_identity=True & address_missing=False,3,0.0
+amount_bucket=q2 & has_identity=True & address_missing=False,4,0.5816782732484321
+amount_bucket=q2 & has_identity=True & address_missing=False,5,3.248796147672552
+amount_bucket=q2 & has_identity=True & address_missing=False,6,1.027863888688631
+product_code=C & card_type=debit & amount_bucket=q2,1,9.826293308020881
+product_code=C & card_type=debit & amount_bucket=q2,2,4.755419730684748
+product_code=C & card_type=debit & amount_bucket=q2,3,0.0
+product_code=C & card_type=debit & amount_bucket=q2,4,0.0
+product_code=C & card_type=debit & amount_bucket=q2,5,2.1625599579473027
+product_code=C & card_type=debit & amount_bucket=q2,6,2.5125561723499867
+product_code=C & amount_bucket=q2,1,8.802721088435373
+product_code=C & amount_bucket=q2,2,8.417386467739824
+product_code=C & amount_bucket=q2,3,0.0
+product_code=C & amount_bucket=q2,4,0.0
+product_code=C & amount_bucket=q2,5,1.69631996701371
+product_code=C & amount_bucket=q2,6,1.8213697160157898
+card_network=visa & amount_bucket=q3 & has_identity=True,1,9.0343716433942
+card_network=visa & amount_bucket=q3 & has_identity=True,2,6.6881780422788415
+card_network=visa & amount_bucket=q3 & has_identity=True,3,0.5373790250916906
+card_network=visa & amount_bucket=q3 & has_identity=True,4,1.0746414639416788
+card_network=visa & amount_bucket=q3 & has_identity=True,5,4.014086869025658
+card_network=visa & amount_bucket=q3 & has_identity=True,6,2.333087874324988
+card_network=visa & has_identity=True & address_missing=False,1,6.621748400852877
+card_network=visa & has_identity=True & address_missing=False,2,3.3703004370907506
+card_network=visa & has_identity=True & address_missing=False,3,2.14963312541578
+card_network=visa & has_identity=True & address_missing=False,4,2.1806211160735187
+card_network=visa & has_identity=True & address_missing=False,5,1.9313358302122348
+card_network=visa & has_identity=True & address_missing=False,6,0.6004939264279355

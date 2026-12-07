@@ -1,0 +1,142 @@
+natural_key,device_type,device_info_raw,os_raw,browser_raw,manufacturer,device_model,os_family,os_version,browser_family,browser_version,conform_method,conform_confidence
+desktop|Linux|Linux|chrome 63.0,desktop,Linux,Linux,chrome 63.0,PC,Desktop,Linux,,Chrome,63,rule,1.0
+desktop|Linux|Linux|chrome 65.0,desktop,Linux,Linux,chrome 65.0,PC,Desktop,Linux,,Chrome,65,rule,1.0
+desktop|Linux|Linux|edge 16.0,desktop,Linux,Linux,edge 16.0,PC,Desktop,Linux,,Edge,16,rule,1.0
+desktop|Linux|Linux|firefox 57.0,desktop,Linux,Linux,firefox 57.0,PC,Desktop,Linux,,Firefox,57,rule,1.0
+desktop|Linux|Linux|safari generic,desktop,Linux,Linux,safari generic,PC,Desktop,Linux,,Safari,,rule,1.0
+desktop|MacOS|Mac OS X 10_12_6|chrome 63.0,desktop,MacOS,Mac OS X 10_12_6,chrome 63.0,Apple,Desktop,macOS,10,Chrome,63,rule,1.0
+desktop|MacOS|Mac OS X 10_12_6|chrome 65.0,desktop,MacOS,Mac OS X 10_12_6,chrome 65.0,Apple,Desktop,macOS,10,Chrome,65,rule,1.0
+desktop|MacOS|Mac OS X 10_12_6|edge 16.0,desktop,MacOS,Mac OS X 10_12_6,edge 16.0,Apple,Desktop,macOS,10,Edge,16,rule,1.0
+desktop|MacOS|Mac OS X 10_12_6|firefox 57.0,desktop,MacOS,Mac OS X 10_12_6,firefox 57.0,Apple,Desktop,macOS,10,Firefox,57,rule,1.0
+desktop|MacOS|Mac OS X 10_12_6|safari generic,desktop,MacOS,Mac OS X 10_12_6,safari generic,Apple,Desktop,macOS,10,Safari,,rule,1.0
+desktop|MacOS|Mac OS X 10_13_2|chrome 63.0,desktop,MacOS,Mac OS X 10_13_2,chrome 63.0,Apple,Desktop,macOS,10,Chrome,63,rule,1.0
+desktop|MacOS|Mac OS X 10_13_2|chrome 65.0,desktop,MacOS,Mac OS X 10_13_2,chrome 65.0,Apple,Desktop,macOS,10,Chrome,65,rule,1.0
+desktop|MacOS|Mac OS X 10_13_2|edge 16.0,desktop,MacOS,Mac OS X 10_13_2,edge 16.0,Apple,Desktop,macOS,10,Edge,16,rule,1.0
+desktop|MacOS|Mac OS X 10_13_2|firefox 57.0,desktop,MacOS,Mac OS X 10_13_2,firefox 57.0,Apple,Desktop,macOS,10,Firefox,57,rule,1.0
+desktop|MacOS|Mac OS X 10_13_2|safari generic,desktop,MacOS,Mac OS X 10_13_2,safari generic,Apple,Desktop,macOS,10,Safari,,rule,1.0
+desktop|Trident/7.0|Windows 7|chrome 63.0,desktop,Trident/7.0,Windows 7,chrome 63.0,PC,Desktop,Windows,7,Chrome,63,rule,1.0
+desktop|Trident/7.0|Windows 7|chrome 65.0,desktop,Trident/7.0,Windows 7,chrome 65.0,PC,Desktop,Windows,7,Chrome,65,rule,1.0
+desktop|Trident/7.0|Windows 7|edge 16.0,desktop,Trident/7.0,Windows 7,edge 16.0,PC,Desktop,Windows,7,Edge,16,rule,1.0
+desktop|Trident/7.0|Windows 7|firefox 57.0,desktop,Trident/7.0,Windows 7,firefox 57.0,PC,Desktop,Windows,7,Firefox,57,rule,1.0
+desktop|Trident/7.0|Windows 7|safari generic,desktop,Trident/7.0,Windows 7,safari generic,PC,Desktop,Windows,7,Safari,,rule,1.0
+desktop|Windows|Windows 10|chrome 63.0,desktop,Windows,Windows 10,chrome 63.0,PC,Desktop,Windows,10,Chrome,63,rule,1.0
+desktop|Windows|Windows 10|chrome 65.0,desktop,Windows,Windows 10,chrome 65.0,PC,Desktop,Windows,10,Chrome,65,rule,1.0
+desktop|Windows|Windows 10|edge 16.0,desktop,Windows,Windows 10,edge 16.0,PC,Desktop,Windows,10,Edge,16,rule,1.0
+desktop|Windows|Windows 10|firefox 57.0,desktop,Windows,Windows 10,firefox 57.0,PC,Desktop,Windows,10,Firefox,57,rule,1.0
+desktop|Windows|Windows 10|safari generic,desktop,Windows,Windows 10,safari generic,PC,Desktop,Windows,10,Safari,,rule,1.0
+desktop|Windows|Windows 7|chrome 63.0,desktop,Windows,Windows 7,chrome 63.0,PC,Desktop,Windows,7,Chrome,63,rule,1.0
+desktop|Windows|Windows 7|chrome 65.0,desktop,Windows,Windows 7,chrome 65.0,PC,Desktop,Windows,7,Chrome,65,rule,1.0
+desktop|Windows|Windows 7|edge 16.0,desktop,Windows,Windows 7,edge 16.0,PC,Desktop,Windows,7,Edge,16,rule,1.0
+desktop|Windows|Windows 7|firefox 57.0,desktop,Windows,Windows 7,firefox 57.0,PC,Desktop,Windows,7,Firefox,57,rule,1.0
+desktop|Windows|Windows 7|safari generic,desktop,Windows,Windows 7,safari generic,PC,Desktop,Windows,7,Safari,,rule,1.0
+desktop|rv:11.0|Windows 8.1|chrome 63.0,desktop,rv:11.0,Windows 8.1,chrome 63.0,PC,Desktop,Windows,8,Chrome,63,rule,1.0
+desktop|rv:11.0|Windows 8.1|chrome 65.0,desktop,rv:11.0,Windows 8.1,chrome 65.0,PC,Desktop,Windows,8,Chrome,65,rule,1.0
+desktop|rv:11.0|Windows 8.1|edge 16.0,desktop,rv:11.0,Windows 8.1,edge 16.0,PC,Desktop,Windows,8,Edge,16,rule,1.0
+desktop|rv:11.0|Windows 8.1|firefox 57.0,desktop,rv:11.0,Windows 8.1,firefox 57.0,PC,Desktop,Windows,8,Firefox,57,rule,1.0
+desktop|rv:11.0|Windows 8.1|safari generic,desktop,rv:11.0,Windows 8.1,safari generic,PC,Desktop,Windows,8,Safari,,rule,1.0
+mobile|LG-H872 Build/NRD90U|Android 7.0|chrome generic,mobile,LG-H872 Build/NRD90U,Android 7.0,chrome generic,LG,LG-H872,Android,7,Chrome,,rule,1.0
+mobile|LG-H872 Build/NRD90U|Android 7.0|mobile safari 11.0,mobile,LG-H872 Build/NRD90U,Android 7.0,mobile safari 11.0,LG,LG-H872,Android,7,Safari,11,rule,1.0
+mobile|LG-H872 Build/NRD90U|Android 7.0|samsung browser 6.2,mobile,LG-H872 Build/NRD90U,Android 7.0,samsung browser 6.2,LG,LG-H872,Android,7,Samsung Internet,6,rule,1.0
+mobile|LG-H872 Build/NRD90U|Android 8.0.0|chrome 63.0 for android,mobile,LG-H872 Build/NRD90U,Android 8.0.0,chrome 63.0 for android,LG,LG-H872,Android,8,Chrome,63,rule,1.0
+mobile|LG-H872 Build/NRD90U|Android 8.0.0|chrome generic,mobile,LG-H872 Build/NRD90U,Android 8.0.0,chrome generic,LG,LG-H872,Android,8,Chrome,,rule,1.0
+mobile|LG-H872 Build/NRD90U|Android 8.0.0|mobile safari 11.0,mobile,LG-H872 Build/NRD90U,Android 8.0.0,mobile safari 11.0,LG,LG-H872,Android,8,Safari,11,rule,1.0
+mobile|LG-H872 Build/NRD90U|Android 8.0.0|mobile safari generic,mobile,LG-H872 Build/NRD90U,Android 8.0.0,mobile safari generic,LG,LG-H872,Android,8,Safari,,rule,1.0
+mobile|LG-H872 Build/NRD90U|Android 8.0.0|samsung browser 6.2,mobile,LG-H872 Build/NRD90U,Android 8.0.0,samsung browser 6.2,LG,LG-H872,Android,8,Samsung Internet,6,rule,1.0
+mobile|LG-H872 Build/NRD90U|Android|chrome 63.0 for android,mobile,LG-H872 Build/NRD90U,Android,chrome 63.0 for android,LG,LG-H872,Android,,Chrome,63,rule,1.0
+mobile|LG-H872 Build/NRD90U|Android|chrome generic,mobile,LG-H872 Build/NRD90U,Android,chrome generic,LG,LG-H872,Android,,Chrome,,rule,1.0
+mobile|LG-H872 Build/NRD90U|Android|mobile safari 11.0,mobile,LG-H872 Build/NRD90U,Android,mobile safari 11.0,LG,LG-H872,Android,,Safari,11,rule,1.0
+mobile|LG-H872 Build/NRD90U|Android|samsung browser 6.2,mobile,LG-H872 Build/NRD90U,Android,samsung browser 6.2,LG,LG-H872,Android,,Samsung Internet,6,rule,1.0
+mobile|Moto G (5) Plus Build/NPNS25.137-35-5|Android 7.0|chrome 63.0 for android,mobile,Moto G (5) Plus Build/NPNS25.137-35-5,Android 7.0,chrome 63.0 for android,Motorola,Moto G (5) Plus,Android,7,Chrome,63,rule,1.0
+mobile|Moto G (5) Plus Build/NPNS25.137-35-5|Android 7.0|chrome generic,mobile,Moto G (5) Plus Build/NPNS25.137-35-5,Android 7.0,chrome generic,Motorola,Moto G (5) Plus,Android,7,Chrome,,rule,1.0
+mobile|Moto G (5) Plus Build/NPNS25.137-35-5|Android 7.0|mobile safari 11.0,mobile,Moto G (5) Plus Build/NPNS25.137-35-5,Android 7.0,mobile safari 11.0,Motorola,Moto G (5) Plus,Android,7,Safari,11,rule,1.0
+mobile|Moto G (5) Plus Build/NPNS25.137-35-5|Android 7.0|mobile safari generic,mobile,Moto G (5) Plus Build/NPNS25.137-35-5,Android 7.0,mobile safari generic,Motorola,Moto G (5) Plus,Android,7,Safari,,rule,1.0
+mobile|Moto G (5) Plus Build/NPNS25.137-35-5|Android 7.0|samsung browser 6.2,mobile,Moto G (5) Plus Build/NPNS25.137-35-5,Android 7.0,samsung browser 6.2,Motorola,Moto G (5) Plus,Android,7,Samsung Internet,6,rule,1.0
+mobile|Moto G (5) Plus Build/NPNS25.137-35-5|Android 8.0.0|chrome 63.0 for android,mobile,Moto G (5) Plus Build/NPNS25.137-35-5,Android 8.0.0,chrome 63.0 for android,Motorola,Moto G (5) Plus,Android,8,Chrome,63,rule,1.0
+mobile|Moto G (5) Plus Build/NPNS25.137-35-5|Android 8.0.0|chrome generic,mobile,Moto G (5) Plus Build/NPNS25.137-35-5,Android 8.0.0,chrome generic,Motorola,Moto G (5) Plus,Android,8,Chrome,,rule,1.0
+mobile|Moto G (5) Plus Build/NPNS25.137-35-5|Android 8.0.0|mobile safari 11.0,mobile,Moto G (5) Plus Build/NPNS25.137-35-5,Android 8.0.0,mobile safari 11.0,Motorola,Moto G (5) Plus,Android,8,Safari,11,rule,1.0
+mobile|Moto G (5) Plus Build/NPNS25.137-35-5|Android 8.0.0|mobile safari generic,mobile,Moto G (5) Plus Build/NPNS25.137-35-5,Android 8.0.0,mobile safari generic,Motorola,Moto G (5) Plus,Android,8,Safari,,rule,1.0
+mobile|Moto G (5) Plus Build/NPNS25.137-35-5|Android 8.0.0|samsung browser 6.2,mobile,Moto G (5) Plus Build/NPNS25.137-35-5,Android 8.0.0,samsung browser 6.2,Motorola,Moto G (5) Plus,Android,8,Samsung Internet,6,rule,1.0
+mobile|Moto G (5) Plus Build/NPNS25.137-35-5|Android|chrome 63.0 for android,mobile,Moto G (5) Plus Build/NPNS25.137-35-5,Android,chrome 63.0 for android,Motorola,Moto G (5) Plus,Android,,Chrome,63,rule,1.0
+mobile|Moto G (5) Plus Build/NPNS25.137-35-5|Android|chrome generic,mobile,Moto G (5) Plus Build/NPNS25.137-35-5,Android,chrome generic,Motorola,Moto G (5) Plus,Android,,Chrome,,rule,1.0
+mobile|Moto G (5) Plus Build/NPNS25.137-35-5|Android|mobile safari 11.0,mobile,Moto G (5) Plus Build/NPNS25.137-35-5,Android,mobile safari 11.0,Motorola,Moto G (5) Plus,Android,,Safari,11,rule,1.0
+mobile|Moto G (5) Plus Build/NPNS25.137-35-5|Android|mobile safari generic,mobile,Moto G (5) Plus Build/NPNS25.137-35-5,Android,mobile safari generic,Motorola,Moto G (5) Plus,Android,,Safari,,rule,1.0
+mobile|Moto G (5) Plus Build/NPNS25.137-35-5|Android|samsung browser 6.2,mobile,Moto G (5) Plus Build/NPNS25.137-35-5,Android,samsung browser 6.2,Motorola,Moto G (5) Plus,Android,,Samsung Internet,6,rule,1.0
+mobile|Pixel 2 Build/OPM1.171019.021|Android 7.0|chrome 63.0 for android,mobile,Pixel 2 Build/OPM1.171019.021,Android 7.0,chrome 63.0 for android,Google,Pixel 2,Android,7,Chrome,63,rule,1.0
+mobile|Pixel 2 Build/OPM1.171019.021|Android 7.0|chrome generic,mobile,Pixel 2 Build/OPM1.171019.021,Android 7.0,chrome generic,Google,Pixel 2,Android,7,Chrome,,rule,1.0
+mobile|Pixel 2 Build/OPM1.171019.021|Android 7.0|mobile safari 11.0,mobile,Pixel 2 Build/OPM1.171019.021,Android 7.0,mobile safari 11.0,Google,Pixel 2,Android,7,Safari,11,rule,1.0
+mobile|Pixel 2 Build/OPM1.171019.021|Android 7.0|mobile safari generic,mobile,Pixel 2 Build/OPM1.171019.021,Android 7.0,mobile safari generic,Google,Pixel 2,Android,7,Safari,,rule,1.0
+mobile|Pixel 2 Build/OPM1.171019.021|Android 7.0|samsung browser 6.2,mobile,Pixel 2 Build/OPM1.171019.021,Android 7.0,samsung browser 6.2,Google,Pixel 2,Android,7,Samsung Internet,6,rule,1.0
+mobile|Pixel 2 Build/OPM1.171019.021|Android 8.0.0|chrome 63.0 for android,mobile,Pixel 2 Build/OPM1.171019.021,Android 8.0.0,chrome 63.0 for android,Google,Pixel 2,Android,8,Chrome,63,rule,1.0
+mobile|Pixel 2 Build/OPM1.171019.021|Android 8.0.0|chrome generic,mobile,Pixel 2 Build/OPM1.171019.021,Android 8.0.0,chrome generic,Google,Pixel 2,Android,8,Chrome,,rule,1.0
+mobile|Pixel 2 Build/OPM1.171019.021|Android 8.0.0|mobile safari 11.0,mobile,Pixel 2 Build/OPM1.171019.021,Android 8.0.0,mobile safari 11.0,Google,Pixel 2,Android,8,Safari,11,rule,1.0
+mobile|Pixel 2 Build/OPM1.171019.021|Android 8.0.0|mobile safari generic,mobile,Pixel 2 Build/OPM1.171019.021,Android 8.0.0,mobile safari generic,Google,Pixel 2,Android,8,Safari,,rule,1.0
+mobile|Pixel 2 Build/OPM1.171019.021|Android 8.0.0|samsung browser 6.2,mobile,Pixel 2 Build/OPM1.171019.021,Android 8.0.0,samsung browser 6.2,Google,Pixel 2,Android,8,Samsung Internet,6,rule,1.0
+mobile|Pixel 2 Build/OPM1.171019.021|Android|chrome 63.0 for android,mobile,Pixel 2 Build/OPM1.171019.021,Android,chrome 63.0 for android,Google,Pixel 2,Android,,Chrome,63,rule,1.0
+mobile|Pixel 2 Build/OPM1.171019.021|Android|chrome generic,mobile,Pixel 2 Build/OPM1.171019.021,Android,chrome generic,Google,Pixel 2,Android,,Chrome,,rule,1.0
+mobile|Pixel 2 Build/OPM1.171019.021|Android|mobile safari 11.0,mobile,Pixel 2 Build/OPM1.171019.021,Android,mobile safari 11.0,Google,Pixel 2,Android,,Safari,11,rule,1.0
+mobile|Pixel 2 Build/OPM1.171019.021|Android|mobile safari generic,mobile,Pixel 2 Build/OPM1.171019.021,Android,mobile safari generic,Google,Pixel 2,Android,,Safari,,rule,1.0
+mobile|Pixel 2 Build/OPM1.171019.021|Android|samsung browser 6.2,mobile,Pixel 2 Build/OPM1.171019.021,Android,samsung browser 6.2,Google,Pixel 2,Android,,Samsung Internet,6,rule,1.0
+mobile|SAMSUNG SM-G960U Build/R16NW|Android 7.0|chrome 63.0 for android,mobile,SAMSUNG SM-G960U Build/R16NW,Android 7.0,chrome 63.0 for android,Samsung,SM-G960U,Android,7,Chrome,63,rule,1.0
+mobile|SAMSUNG SM-G960U Build/R16NW|Android 7.0|chrome generic,mobile,SAMSUNG SM-G960U Build/R16NW,Android 7.0,chrome generic,Samsung,SM-G960U,Android,7,Chrome,,rule,1.0
+mobile|SAMSUNG SM-G960U Build/R16NW|Android 7.0|mobile safari 11.0,mobile,SAMSUNG SM-G960U Build/R16NW,Android 7.0,mobile safari 11.0,Samsung,SM-G960U,Android,7,Safari,11,rule,1.0
+mobile|SAMSUNG SM-G960U Build/R16NW|Android 7.0|mobile safari generic,mobile,SAMSUNG SM-G960U Build/R16NW,Android 7.0,mobile safari generic,Samsung,SM-G960U,Android,7,Safari,,rule,1.0
+mobile|SAMSUNG SM-G960U Build/R16NW|Android 7.0|samsung browser 6.2,mobile,SAMSUNG SM-G960U Build/R16NW,Android 7.0,samsung browser 6.2,Samsung,SM-G960U,Android,7,Samsung Internet,6,rule,1.0
+mobile|SAMSUNG SM-G960U Build/R16NW|Android 8.0.0|chrome 63.0 for android,mobile,SAMSUNG SM-G960U Build/R16NW,Android 8.0.0,chrome 63.0 for android,Samsung,SM-G960U,Android,8,Chrome,63,rule,1.0
+mobile|SAMSUNG SM-G960U Build/R16NW|Android 8.0.0|chrome generic,mobile,SAMSUNG SM-G960U Build/R16NW,Android 8.0.0,chrome generic,Samsung,SM-G960U,Android,8,Chrome,,rule,1.0
+mobile|SAMSUNG SM-G960U Build/R16NW|Android 8.0.0|mobile safari 11.0,mobile,SAMSUNG SM-G960U Build/R16NW,Android 8.0.0,mobile safari 11.0,Samsung,SM-G960U,Android,8,Safari,11,rule,1.0
+mobile|SAMSUNG SM-G960U Build/R16NW|Android 8.0.0|mobile safari generic,mobile,SAMSUNG SM-G960U Build/R16NW,Android 8.0.0,mobile safari generic,Samsung,SM-G960U,Android,8,Safari,,rule,1.0
+mobile|SAMSUNG SM-G960U Build/R16NW|Android 8.0.0|samsung browser 6.2,mobile,SAMSUNG SM-G960U Build/R16NW,Android 8.0.0,samsung browser 6.2,Samsung,SM-G960U,Android,8,Samsung Internet,6,rule,1.0
+mobile|SAMSUNG SM-G960U Build/R16NW|Android|chrome 63.0 for android,mobile,SAMSUNG SM-G960U Build/R16NW,Android,chrome 63.0 for android,Samsung,SM-G960U,Android,,Chrome,63,rule,1.0
+mobile|SAMSUNG SM-G960U Build/R16NW|Android|chrome generic,mobile,SAMSUNG SM-G960U Build/R16NW,Android,chrome generic,Samsung,SM-G960U,Android,,Chrome,,rule,1.0
+mobile|SAMSUNG SM-G960U Build/R16NW|Android|mobile safari 11.0,mobile,SAMSUNG SM-G960U Build/R16NW,Android,mobile safari 11.0,Samsung,SM-G960U,Android,,Safari,11,rule,1.0
+mobile|SAMSUNG SM-G960U Build/R16NW|Android|mobile safari generic,mobile,SAMSUNG SM-G960U Build/R16NW,Android,mobile safari generic,Samsung,SM-G960U,Android,,Safari,,rule,1.0
+mobile|SAMSUNG SM-G960U Build/R16NW|Android|samsung browser 6.2,mobile,SAMSUNG SM-G960U Build/R16NW,Android,samsung browser 6.2,Samsung,SM-G960U,Android,,Samsung Internet,6,rule,1.0
+mobile|SM-G930V Build/NRD90M|Android 7.0|chrome 63.0 for android,mobile,SM-G930V Build/NRD90M,Android 7.0,chrome 63.0 for android,Samsung,SM-G930V,Android,7,Chrome,63,rule,1.0
+mobile|SM-G930V Build/NRD90M|Android 7.0|mobile safari 11.0,mobile,SM-G930V Build/NRD90M,Android 7.0,mobile safari 11.0,Samsung,SM-G930V,Android,7,Safari,11,rule,1.0
+mobile|SM-G930V Build/NRD90M|Android 7.0|mobile safari generic,mobile,SM-G930V Build/NRD90M,Android 7.0,mobile safari generic,Samsung,SM-G930V,Android,7,Safari,,rule,1.0
+mobile|SM-G930V Build/NRD90M|Android 7.0|samsung browser 6.2,mobile,SM-G930V Build/NRD90M,Android 7.0,samsung browser 6.2,Samsung,SM-G930V,Android,7,Samsung Internet,6,rule,1.0
+mobile|SM-G930V Build/NRD90M|Android 8.0.0|chrome 63.0 for android,mobile,SM-G930V Build/NRD90M,Android 8.0.0,chrome 63.0 for android,Samsung,SM-G930V,Android,8,Chrome,63,rule,1.0
+mobile|SM-G930V Build/NRD90M|Android 8.0.0|chrome generic,mobile,SM-G930V Build/NRD90M,Android 8.0.0,chrome generic,Samsung,SM-G930V,Android,8,Chrome,,rule,1.0
+mobile|SM-G930V Build/NRD90M|Android 8.0.0|mobile safari 11.0,mobile,SM-G930V Build/NRD90M,Android 8.0.0,mobile safari 11.0,Samsung,SM-G930V,Android,8,Safari,11,rule,1.0
+mobile|SM-G930V Build/NRD90M|Android 8.0.0|mobile safari generic,mobile,SM-G930V Build/NRD90M,Android 8.0.0,mobile safari generic,Samsung,SM-G930V,Android,8,Safari,,rule,1.0
+mobile|SM-G930V Build/NRD90M|Android 8.0.0|samsung browser 6.2,mobile,SM-G930V Build/NRD90M,Android 8.0.0,samsung browser 6.2,Samsung,SM-G930V,Android,8,Samsung Internet,6,rule,1.0
+mobile|SM-G930V Build/NRD90M|Android|chrome 63.0 for android,mobile,SM-G930V Build/NRD90M,Android,chrome 63.0 for android,Samsung,SM-G930V,Android,,Chrome,63,rule,1.0
+mobile|SM-G930V Build/NRD90M|Android|chrome generic,mobile,SM-G930V Build/NRD90M,Android,chrome generic,Samsung,SM-G930V,Android,,Chrome,,rule,1.0
+mobile|SM-G930V Build/NRD90M|Android|mobile safari 11.0,mobile,SM-G930V Build/NRD90M,Android,mobile safari 11.0,Samsung,SM-G930V,Android,,Safari,11,rule,1.0
+mobile|SM-G930V Build/NRD90M|Android|mobile safari generic,mobile,SM-G930V Build/NRD90M,Android,mobile safari generic,Samsung,SM-G930V,Android,,Safari,,rule,1.0
+mobile|SM-G930V Build/NRD90M|Android|samsung browser 6.2,mobile,SM-G930V Build/NRD90M,Android,samsung browser 6.2,Samsung,SM-G930V,Android,,Samsung Internet,6,rule,1.0
+mobile|SM-J700M Build/MMB29K|Android 7.0|chrome 63.0 for android,mobile,SM-J700M Build/MMB29K,Android 7.0,chrome 63.0 for android,Samsung,SM-J700M,Android,7,Chrome,63,rule,1.0
+mobile|SM-J700M Build/MMB29K|Android 7.0|chrome generic,mobile,SM-J700M Build/MMB29K,Android 7.0,chrome generic,Samsung,SM-J700M,Android,7,Chrome,,rule,1.0
+mobile|SM-J700M Build/MMB29K|Android 7.0|mobile safari 11.0,mobile,SM-J700M Build/MMB29K,Android 7.0,mobile safari 11.0,Samsung,SM-J700M,Android,7,Safari,11,rule,1.0
+mobile|SM-J700M Build/MMB29K|Android 7.0|mobile safari generic,mobile,SM-J700M Build/MMB29K,Android 7.0,mobile safari generic,Samsung,SM-J700M,Android,7,Safari,,rule,1.0
+mobile|SM-J700M Build/MMB29K|Android 7.0|samsung browser 6.2,mobile,SM-J700M Build/MMB29K,Android 7.0,samsung browser 6.2,Samsung,SM-J700M,Android,7,Samsung Internet,6,rule,1.0
+mobile|SM-J700M Build/MMB29K|Android 8.0.0|chrome 63.0 for android,mobile,SM-J700M Build/MMB29K,Android 8.0.0,chrome 63.0 for android,Samsung,SM-J700M,Android,8,Chrome,63,rule,1.0
+mobile|SM-J700M Build/MMB29K|Android 8.0.0|chrome generic,mobile,SM-J700M Build/MMB29K,Android 8.0.0,chrome generic,Samsung,SM-J700M,Android,8,Chrome,,rule,1.0
+mobile|SM-J700M Build/MMB29K|Android 8.0.0|mobile safari 11.0,mobile,SM-J700M Build/MMB29K,Android 8.0.0,mobile safari 11.0,Samsung,SM-J700M,Android,8,Safari,11,rule,1.0
+mobile|SM-J700M Build/MMB29K|Android 8.0.0|mobile safari generic,mobile,SM-J700M Build/MMB29K,Android 8.0.0,mobile safari generic,Samsung,SM-J700M,Android,8,Safari,,rule,1.0
+mobile|SM-J700M Build/MMB29K|Android 8.0.0|samsung browser 6.2,mobile,SM-J700M Build/MMB29K,Android 8.0.0,samsung browser 6.2,Samsung,SM-J700M,Android,8,Samsung Internet,6,rule,1.0
+mobile|SM-J700M Build/MMB29K|Android|chrome 63.0 for android,mobile,SM-J700M Build/MMB29K,Android,chrome 63.0 for android,Samsung,SM-J700M,Android,,Chrome,63,rule,1.0
+mobile|SM-J700M Build/MMB29K|Android|chrome generic,mobile,SM-J700M Build/MMB29K,Android,chrome generic,Samsung,SM-J700M,Android,,Chrome,,rule,1.0
+mobile|SM-J700M Build/MMB29K|Android|mobile safari 11.0,mobile,SM-J700M Build/MMB29K,Android,mobile safari 11.0,Samsung,SM-J700M,Android,,Safari,11,rule,1.0
+mobile|SM-J700M Build/MMB29K|Android|mobile safari generic,mobile,SM-J700M Build/MMB29K,Android,mobile safari generic,Samsung,SM-J700M,Android,,Safari,,rule,1.0
+mobile|SM-J700M Build/MMB29K|Android|samsung browser 6.2,mobile,SM-J700M Build/MMB29K,Android,samsung browser 6.2,Samsung,SM-J700M,Android,,Samsung Internet,6,rule,1.0
+mobile|iOS Device|iOS 11.2.1|chrome 63.0 for android,mobile,iOS Device,iOS 11.2.1,chrome 63.0 for android,Apple,iOS Device,iOS,11,Chrome,63,rule,1.0
+mobile|iOS Device|iOS 11.2.1|chrome generic,mobile,iOS Device,iOS 11.2.1,chrome generic,Apple,iOS Device,iOS,11,Chrome,,rule,1.0
+mobile|iOS Device|iOS 11.2.1|mobile safari 11.0,mobile,iOS Device,iOS 11.2.1,mobile safari 11.0,Apple,iOS Device,iOS,11,Safari,11,rule,1.0
+mobile|iOS Device|iOS 11.2.1|mobile safari generic,mobile,iOS Device,iOS 11.2.1,mobile safari generic,Apple,iOS Device,iOS,11,Safari,,rule,1.0
+mobile|iOS Device|iOS 11.2.1|samsung browser 6.2,mobile,iOS Device,iOS 11.2.1,samsung browser 6.2,Apple,iOS Device,iOS,11,Samsung Internet,6,rule,1.0
+mobile|moto e5 play Build/OPGS28.54-53-8|Android 7.0|chrome 63.0 for android,mobile,moto e5 play Build/OPGS28.54-53-8,Android 7.0,chrome 63.0 for android,Motorola,moto e5 play,Android,7,Chrome,63,rule,1.0
+mobile|moto e5 play Build/OPGS28.54-53-8|Android 7.0|chrome generic,mobile,moto e5 play Build/OPGS28.54-53-8,Android 7.0,chrome generic,Motorola,moto e5 play,Android,7,Chrome,,rule,1.0
+mobile|moto e5 play Build/OPGS28.54-53-8|Android 7.0|mobile safari 11.0,mobile,moto e5 play Build/OPGS28.54-53-8,Android 7.0,mobile safari 11.0,Motorola,moto e5 play,Android,7,Safari,11,rule,1.0
+mobile|moto e5 play Build/OPGS28.54-53-8|Android 7.0|mobile safari generic,mobile,moto e5 play Build/OPGS28.54-53-8,Android 7.0,mobile safari generic,Motorola,moto e5 play,Android,7,Safari,,rule,1.0
+mobile|moto e5 play Build/OPGS28.54-53-8|Android 7.0|samsung browser 6.2,mobile,moto e5 play Build/OPGS28.54-53-8,Android 7.0,samsung browser 6.2,Motorola,moto e5 play,Android,7,Samsung Internet,6,rule,1.0
+mobile|moto e5 play Build/OPGS28.54-53-8|Android 8.0.0|chrome 63.0 for android,mobile,moto e5 play Build/OPGS28.54-53-8,Android 8.0.0,chrome 63.0 for android,Motorola,moto e5 play,Android,8,Chrome,63,rule,1.0
+mobile|moto e5 play Build/OPGS28.54-53-8|Android 8.0.0|chrome generic,mobile,moto e5 play Build/OPGS28.54-53-8,Android 8.0.0,chrome generic,Motorola,moto e5 play,Android,8,Chrome,,rule,1.0
+mobile|moto e5 play Build/OPGS28.54-53-8|Android 8.0.0|mobile safari 11.0,mobile,moto e5 play Build/OPGS28.54-53-8,Android 8.0.0,mobile safari 11.0,Motorola,moto e5 play,Android,8,Safari,11,rule,1.0
+mobile|moto e5 play Build/OPGS28.54-53-8|Android 8.0.0|mobile safari generic,mobile,moto e5 play Build/OPGS28.54-53-8,Android 8.0.0,mobile safari generic,Motorola,moto e5 play,Android,8,Safari,,rule,1.0
+mobile|moto e5 play Build/OPGS28.54-53-8|Android 8.0.0|samsung browser 6.2,mobile,moto e5 play Build/OPGS28.54-53-8,Android 8.0.0,samsung browser 6.2,Motorola,moto e5 play,Android,8,Samsung Internet,6,rule,1.0
+mobile|moto e5 play Build/OPGS28.54-53-8|Android|chrome 63.0 for android,mobile,moto e5 play Build/OPGS28.54-53-8,Android,chrome 63.0 for android,Motorola,moto e5 play,Android,,Chrome,63,rule,1.0
+mobile|moto e5 play Build/OPGS28.54-53-8|Android|chrome generic,mobile,moto e5 play Build/OPGS28.54-53-8,Android,chrome generic,Motorola,moto e5 play,Android,,Chrome,,rule,1.0
+mobile|moto e5 play Build/OPGS28.54-53-8|Android|mobile safari 11.0,mobile,moto e5 play Build/OPGS28.54-53-8,Android,mobile safari 11.0,Motorola,moto e5 play,Android,,Safari,11,rule,1.0
+mobile|moto e5 play Build/OPGS28.54-53-8|Android|mobile safari generic,mobile,moto e5 play Build/OPGS28.54-53-8,Android,mobile safari generic,Motorola,moto e5 play,Android,,Safari,,rule,1.0
+mobile|moto e5 play Build/OPGS28.54-53-8|Android|samsung browser 6.2,mobile,moto e5 play Build/OPGS28.54-53-8,Android,samsung browser 6.2,Motorola,moto e5 play,Android,,Samsung Internet,6,rule,1.0

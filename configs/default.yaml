@@ -1,0 +1,65 @@
+# CS 7050 project configuration (real IEEE-CIS data).
+# All scripts read this file; change settings here rather than in code.
+
+seed: 42
+
+data:
+  source: kaggle                  # kaggle | synthetic
+  raw_dir: data/raw               # train_transaction.csv and train_identity.csv
+  start_date: "2017-11-30"        # assumed reference date for TransactionDT (common in public work)
+  synthetic:                      # only used when source: synthetic
+    n_cards: 6000
+    n_days: 182
+    seed: 7
+
+database:
+  # psql connection settings. Environment variables PGHOST, PGPORT, PGUSER and
+  # PGDATABASE override these; the password is read from PGPASSWORD or ~/.pgpass.
+  host: localhost
+  port: 5432
+  user: postgres
+  dbname: fraud_dw
+
+split:
+  # Train/validation/test/holdout flags stored in dim_date, as fractions of the day range.
+  train_frac: 0.50                # ~months 1-3
+  val_frac: 0.1667                # ~month 4
+  holdout_days: 14                # final two weeks, untouched until the final evaluation
+
+drift:
+  attributes: [card_network, card_type, product_code, device_type, email_provider, amount_bucket]
+  amount_buckets: 10              # quantile buckets of TransactionAmt, fitted on the train period
+  epsilon: 0.0001                 # floor for empty bins in PSI
+  alarm_threshold: 0.10           # PSI >= 0.10 moderate shift, >= 0.25 major shift
+
+assoc:
+  attributes: [product_code, card_network, card_type, device_type, os_family, browser_family,
+               email_provider, amount_bucket, has_identity, address_missing]
+  min_support: 0.05               # within the fraud slice of each month
+  max_len: 3
+  min_lift: 2.0                   # lift of X -> fraud against all transactions that month
+  min_fraud_cards: 5              # covered fraud must come from >= this many distinct cards
+  top_k: 20                       # rules compared month to month for turnover
+
+classification:
+  models: [logreg, gbdt]
+  random_kfold_k: 5
+  fpr_target: 0.01
+  n_bootstrap: 300
+  low_card_max: 30
+  include_v_columns: false       # the 339 anonymised V columns are left out of classification: with them,
+                                 # gradient boosting on 417k rows needs more than ~6 GB of memory
+  gbdt:                           # LightGBM if installed, otherwise sklearn HistGradientBoosting
+    n_estimators: 400
+    learning_rate: 0.05
+    num_leaves: 63
+    subsample: 0.8
+    colsample_bytree: 0.5
+    min_child_samples: 50
+  logreg:
+    C: 0.1
+    max_iter: 400
+
+reports:
+  dir: reports
+  figures_dir: reports/figures

@@ -1,0 +1,20 @@
+# Smoke-test configuration: synthetic data with the IEEE-CIS schema.
+# Use it to check the pipeline end to end. Its numbers are NOT findings about real fraud.
+
+inherit: default.yaml
+
+data:
+  source: synthetic
+  raw_dir: data/raw_synthetic
+
+database:
+  dbname: fraud_dw_synthetic
+
+classification:
+  n_bootstrap: 200
+  gbdt:
+    n_estimators: 200
+
+reports:
+  dir: reports/synthetic
+  figures_dir: reports/synthetic/figures

@@ -1,0 +1,16 @@
+week_num,split,attribute,psi,week_rows
+13,val,product_code,0.203,27770
+13,val,device_type,0.14,27770
+14,val,product_code,0.14,21901
+15,val,product_code,0.13,20700
+16,val,product_code,0.143,21003
+17,test,product_code,0.136,23824
+18,test,product_code,0.121,19622
+19,test,product_code,0.116,18630
+20,test,product_code,0.116,18460
+21,test,product_code,0.123,20378
+22,test,card_type,0.118,20740
+22,test,product_code,0.111,20740
+24,holdout,product_code,0.163,20206
+25,holdout,product_code,0.109,17681
+26,holdout,product_code,0.108,2754

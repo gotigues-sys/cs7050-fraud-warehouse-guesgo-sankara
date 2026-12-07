@@ -1,0 +1,7 @@
+attribute,max_psi,mean_psi,weeks_alarmed,first_alarm_week,max_psi_within_train
+product_code,0.261,0.114,8,18,0.086
+device_type,0.131,0.077,3,22,0.09
+email_provider,0.067,0.029,0,,0.203
+amount_bucket,0.029,0.012,0,,0.051
+card_network,0.028,0.006,0,,0.035
+card_type,0.006,0.002,0,,0.004

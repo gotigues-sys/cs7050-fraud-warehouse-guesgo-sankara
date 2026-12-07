@@ -1,0 +1,38 @@
+month_num,card_network,transactions,fraud_rate_pct,amount_total
+1,(all networks),137321,2.59,17572882
+1,american express,4471,0.98,833960
+1,discover,1955,2.56,400312
+1,mastercard,40565,2.96,5021847
+1,unknown,8,25.0,404
+1,visa,90322,2.5,11316358
+2,(all networks),92585,4.0,12581696
+2,american express,743,7.4,121990
+2,discover,1030,5.92,288890
+2,mastercard,29199,4.06,3895452
+2,unknown,1,100.0,250
+2,visa,61612,3.9,8275114
+3,(all networks),86021,4.01,11924800
+3,american express,805,8.2,128834
+3,discover,890,12.58,260155
+3,mastercard,28477,4.05,3927218
+3,unknown,816,2.7,157212
+3,visa,55033,3.81,7451382
+4,(all networks),101632,3.95,14151859
+4,american express,746,3.22,120498
+4,discover,934,10.17,257067
+4,mastercard,34162,3.45,4624003
+4,unknown,4,25.0,477
+4,visa,65786,4.13,9149814
+5,(all networks),83655,3.38,11257171
+5,american express,725,4.0,110116
+5,discover,908,12.89,265778
+5,mastercard,27471,3.09,3610063
+5,unknown,4,0.0,438
+5,visa,54547,3.36,7270777
+6,(all networks),89326,3.49,12250541
+6,american express,838,2.51,125822
+6,discover,934,8.46,295304
+6,mastercard,29343,3.17,3971426
+6,unknown,744,2.02,85165
+6,visa,57467,3.6,7772824
+(all months),(all networks),590540,3.5,79738949

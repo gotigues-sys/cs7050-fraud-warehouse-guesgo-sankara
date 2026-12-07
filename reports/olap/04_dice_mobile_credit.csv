@@ -1,0 +1,9 @@
+split,email_provider,transactions,fraud_rate_pct
+train,anonymous,1439,14.32
+train,google,6349,16.33
+val,anonymous,236,2.54
+val,google,1185,22.62
+test,anonymous,364,7.14
+test,google,1794,18.06
+holdout,anonymous,94,7.45
+holdout,google,572,23.95
